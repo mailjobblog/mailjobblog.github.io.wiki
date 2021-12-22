@@ -1,13 +1,4 @@
----
-title: Hexo 管理网站
-categories: blog
-toc: true
-abbrlink: 1554618659
-date: 2021-01-21 16:00:00
----
-<meta name="referrer" content="no-referrer"/>
-
->下面说一种我个人比较喜欢的hexo管理组合
+下面说一种我个人比较喜欢的hexo管理组合
 
 ### 管理工具下载
 
@@ -34,4 +25,4 @@ date: 2021-01-21 16:00:00
 
 ### Typora编辑器配置picgo如下
 
-<img src="http://img.github.mailjob.net/jefferyjob.github.io/image-20210122020542805.png" alt="image-20210122020542805" style="zoom: 150%;" />
+![](http://img.github.mailjob.net/jefferyjob.github.io/image-20210122020542805.png)

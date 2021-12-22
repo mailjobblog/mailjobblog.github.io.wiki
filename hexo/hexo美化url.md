@@ -8,18 +8,16 @@ date: 2021-01-21 18:00:00
 
 ## 前言
 
-> 在做次URL优化之前，hexo-next文章链接默认的生成规则是：`:year/:month/:day/:title`，是按照年、月、日、标题来生成的。
-> 比如：`https://blog.mailjob.net/2019/08/12/hello-world/` 这样，如果文章标题是中文的话，后面的 `title` 还会被 `urlencode` 变成一长串，非常不利于阅读，更不利于 `SEO`
->
-> 一种解决方案是：使用**`hexo-permalink-pinyin插件`**，将中文转英文
->
-> 这样方案也存在一定的缺陷，比如修改了文章标题，重新`hexo`三连后，`URL`就变了，以前的文章地址变成了`404`。而且这样生成的URL层级也很深，不利于SEO。
->
-> 那能不能生成唯一不变的URl链接呢？答案是可以的。这就是我们要说的`hexo-abbrlink`插件
+在做次URL优化之前，hexo-next文章链接默认的生成规则是：`:year/:month/:day/:title`，是按照年、月、日、标题来生成的。  
+比如：`https://blog.mailjob.net/2019/08/12/hello-world/` 这样，如果文章标题是中文的话，后面的 `title` 还会被 `urlencode` 变成一长串，非常不利于阅读，更不利于 `SEO`。  
+  
+一种解决方案是：使用**`hexo-permalink-pinyin插件`**，将中文转英文。  
+这样方案也存在一定的缺陷，比如修改了文章标题，重新`hexo`三连后，`URL`就变了，以前的文章地址变成了`404`。而且这样生成的URL层级也很深，不利于SEO。  
+那能不能生成唯一不变的URl链接呢？答案是可以的。这就是我们要说的`hexo-abbrlink`插件。  
 
 ## 参考文献
 
-> hexo-abbrlink：https://github.com/rozbo/hexo-abbrlink
+- hexo-abbrlink：https://github.com/rozbo/hexo-abbrlink
 
 ## 实现步骤
 

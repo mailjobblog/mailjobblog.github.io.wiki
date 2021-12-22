@@ -1,31 +1,17 @@
----
-title: Hexo 图片上传七牛云
-categories: blog
-toc: true
-abbrlink: 3930982599
-date: 2021-01-21 15:00:00
----
-<meta name="referrer" content="no-referrer"/>
+## 参考文献
 
-# 相关链接
+- 插件github地址：https://github.com/gyk001/hexo-qiniu-sync  
+- 七牛云注册：https://www.qiniu.com/
 
-> 插件github地址：https://github.com/gyk001/hexo-qiniu-sync
->
-> 七牛云注册：https://www.qiniu.com/
-
-
-
-# 开始安装
-
-
+## 开始安装
 
 ### 安装七牛云插件
 
 - 安装七牛云插件
 
-  ```dart
-  npm install hexo-qiniu-sync --save
-  ```
+```dart
+npm install hexo-qiniu-sync --save
+```
 
 ### 配置相关信息
 

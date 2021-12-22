@@ -1,11 +1,3 @@
----
-title: hexo文章图片点击放大
-toc: true
-categories: blog
-abbrlink: 3033790341
-date: 2021-09-23 12:35:25
----
-
 ### 主题配置
 
 为了提高主题的可扩展性和可控制性，在 `主题配置` 文件中加入 `fancybox` 字段：
@@ -73,7 +65,5 @@ $(document).ready(function() {
 
 ### 参考博文
 
-> https://blog.csdn.net/kkstrive/article/details/78607094
->
-> https://www.php.cn/blog/detail/19580.html
-
+> https://blog.csdn.net/kkstrive/article/details/78607094  
+> https://www.php.cn/blog/detail/19580.html  

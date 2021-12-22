@@ -1,12 +1,3 @@
----
-title: Hexo 避坑指南
-categories: blog
-toc: true
-abbrlink: 2342268925
-date: 2021-01-21 15:00:00
----
-<meta name="referrer" content="no-referrer"/>
-
 #### 引入网络图片无法显示
 
 在 md 文件的头部加入以下代码即可
@@ -63,6 +54,4 @@ categories: {{ categories }}
 tags:
 	- {{ tags }}
 ---
-<meta name="referrer" content="no-referrer"/>
 ```
-

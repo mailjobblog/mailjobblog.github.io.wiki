@@ -1,18 +1,8 @@
----
-title: Hexo 数学公式支持
-toc: true
-categories: blog
-abbrlink: 712298389
-date: 2021-01-21 18:30:41
-mathjax: true
-katex: true
----
-
 ## 使Simple主题支持数学公式
 
 在使用 hexo 主题模版 [hexo-theme-simple99](https://github.com/Nov8nana/hexo-theme-simple99) 的时候，发现改模版并不支持数学公式的渲染，随即动手开始改造改模版使其支持数学公式的解析。
 
-### 查阅的资料
+### 参考文献
 
 > Katex渲染器语法参考：https://katex.org/docs/supported.html  
 > 配置的参数说明：https://blog.csdn.net/qq_36667170/article/details/105846999  

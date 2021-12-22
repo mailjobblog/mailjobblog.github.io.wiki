@@ -1,12 +1,3 @@
----
-title: Hexo 搭建 hexo-admin 管理网站
-categories: blog
-toc: true
-abbrlink: 3006805619
-date: 2021-01-21 15:00:00
----
-<meta name="referrer" content="no-referrer"/>
-
 ## 1. 原始方法
 
 在我们放置博客文件的文件夹Hexo中，`source/_posts/` 目录下存放着所有博文的Markdown文件，初始化只有一个 `hello-world.md` 文件。
@@ -51,12 +42,10 @@ npm install --save hexo-admin
 hexo server -d
 ```
 
-即可在localhost:4000/admin/中编辑博文了。
+即可在localhost:4000/admin/中编辑博文了
+
 ![img](http://img.github.mailjob.net/oss.github/20210218115815.jpeg)
-
 ![img](http://img.github.mailjob.net/oss.github/20210218115819.jpeg)
-
-
 
 然后，Deploy之前，还需要编辑配置文件 `_config.yml`。(否则会出现Error: Config value "admin.deployCommand" not found或者Error: spawn hexo ENOENT之类的报错。)
 如果是Windows则在末尾加上
@@ -82,5 +71,4 @@ hexo g -d
 Hexo Admin可以直接复制图片粘贴，然后自动下载到 `source/images` 目录并重命名。但在Windows中粘贴后会出现裂图。这时就需要手动把括号中的前后两个斜杠去掉，就能正常显示。
 
 ![img](http://img.github.mailjob.net/oss.github/20210218115746.jpeg)
-
 ![img](http://img.github.mailjob.net/oss.github/20210218115752.jpeg)
