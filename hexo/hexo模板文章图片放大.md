@@ -1,4 +1,4 @@
-## 使Simple主题支持数学公式
+## 使Simple主题支持图片点击放大
 
 在使用 hexo 主题模版 [hexo-theme-simple99](https://github.com/Nov8nana/hexo-theme-simple99) 的时候，发现该模版并不支持数学公式的渲染，随即动手开始改造改模版使其支持图片点击放大。
 
