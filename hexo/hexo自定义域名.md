@@ -5,8 +5,6 @@ toc: true
 abbrlink: 697305190
 date: 2021-01-21 15:00:00
 ---
-<meta name="referrer" content="no-referrer"/>
-
 
 # 绑定自己的域名
 
