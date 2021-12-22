@@ -1,11 +1,3 @@
----
-title: Hexo 美化 Url
-categories: blog
-toc: true
-abbrlink: 12576304
-date: 2021-01-21 18:00:00
----
-
 ## 前言
 
 在做次URL优化之前，hexo-next文章链接默认的生成规则是：`:year/:month/:day/:title`，是按照年、月、日、标题来生成的。  
