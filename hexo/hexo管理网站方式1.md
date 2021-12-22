@@ -1,6 +1,10 @@
-## 1. 原始方法
+## 方法介绍
 
-在我们放置博客文件的文件夹Hexo中，`source/_posts/` 目录下存放着所有博文的Markdown文件，初始化只有一个 `hello-world.md` 文件。
+
+
+## 管理方法
+
+在我们放置博客文件的文件夹Hexo中`source/_posts/` 目录下存放着所有博文的Markdown文件，初始化只有一个 `hello-world.md` 文件。
 我们可以在Git Bash中创建新博文：
 
 ```
@@ -22,7 +26,7 @@ PS：关于在博文中插入图片
 可以把图片统一放置在source/images目录下，然后在使用时用下述方式引用。
 
 ```
-![](/images/image.jpg)
+![img](/images/image.jpg)
 ```
 
 更多相关的操作，可以查看Hexo的[官网](https://hexo.io/zh-cn/docs/writing)。

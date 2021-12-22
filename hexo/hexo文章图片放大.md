@@ -1,3 +1,9 @@
+## 使Simple主题支持数学公式
+
+在使用 hexo 主题模版 [hexo-theme-simple99](https://github.com/Nov8nana/hexo-theme-simple99) 的时候，发现该模版并不支持数学公式的渲染，随即动手开始改造改模版使其支持图片点击放大。
+
+## 修改步骤
+
 ### 主题配置
 
 为了提高主题的可扩展性和可控制性，在 `主题配置` 文件中加入 `fancybox` 字段：
@@ -65,5 +71,5 @@ $(document).ready(function() {
 
 ### 参考博文
 
-> https://blog.csdn.net/kkstrive/article/details/78607094  
-> https://www.php.cn/blog/detail/19580.html  
+- https://blog.csdn.net/kkstrive/article/details/78607094  
+- https://www.php.cn/blog/detail/19580.html  

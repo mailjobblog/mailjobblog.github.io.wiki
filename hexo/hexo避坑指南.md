@@ -1,4 +1,7 @@
-#### 引入网络图片无法显示
+##  前言
+该文章是针对于本站博主在 hexo 博客搭建过程中，遇到的一些问题和相应的解决方案的整理
+## QA
+### 引入网络图片无法显示
 
 在 md 文件的头部加入以下代码即可
 
@@ -6,7 +9,7 @@
 <meta name="referrer" content="no-referrer"/>
 ```
 
-#### hexo 部署到多个仓库
+### hexo 部署到多个仓库
 
 ```
 deploy:
@@ -17,7 +20,7 @@ deploy:
   branch: main
 ```
 
-#### source里面的README.md每次hexo g被转义成html文件问题
+### source里面的README.md每次hexo g被转义成html文件问题
 
 跟目录的 `_config.yml` 文件加入忽略
 
@@ -38,7 +41,7 @@ skip_render使用了minimatch，开始匹配的位置是基于你的source_dir�
 - 单个文件夹下全部文件以及子目录:skip_render: test/**
 
 
-#### Hexo文章Scaffolds脚手架
+### Hexo文章Scaffolds脚手架
 
 当然有，这时候Scaffolds脚手架登场了
 

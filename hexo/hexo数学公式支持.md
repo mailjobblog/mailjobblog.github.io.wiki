@@ -1,24 +1,24 @@
 ## 使Simple主题支持数学公式
 
-在使用 hexo 主题模版 [hexo-theme-simple99](https://github.com/Nov8nana/hexo-theme-simple99) 的时候，发现改模版并不支持数学公式的渲染，随即动手开始改造改模版使其支持数学公式的解析。
+在使用 hexo 主题模版 [hexo-theme-simple99](https://github.com/Nov8nana/hexo-theme-simple99) 的时候，发现该模版并不支持数学公式的渲染，随即动手开始改造改模版使其支持数学公式的解析。
 
-### 参考文献
+## 参考文献
 
-> Katex渲染器语法参考：https://katex.org/docs/supported.html  
-> 配置的参数说明：https://blog.csdn.net/qq_36667170/article/details/105846999  
-> 常见错误（$转义）：https://github.com/theme-kaze/hexo-theme-kaze/issues/24  
-> 常见错误（unicode错误）：http://mtw.so/6qEG7l  
+-  Katex渲染器语法参考：https://katex.org/docs/supported.html  
+- 配置的参数说明：https://blog.csdn.net/qq_36667170/article/details/105846999  
+- 常见错误（$转义）：https://github.com/theme-kaze/hexo-theme-kaze/issues/24  
+- 常见错误（unicode错误）：http://mtw.so/6qEG7l  
 
-### 部署过程
+## 部署过程
 
-#### 插件安装
+### 插件安装
 
 ```shell
 npm uninstall hexo-renderer-marked --save
 npm install hexo-renderer-markdown-it-plus --save
 ```
 
-#### 修改主题的配置文件
+### 修改主题的配置文件
 
 在主题模版的`_config.yml`中编辑:
 
@@ -49,7 +49,7 @@ markdown_it_plus:
     permalinkSymbol: ¶
 ```
 
-#### 主题head.ejs中引入css
+### 主题head.ejs中引入css
 
 在主题文件 `themes/simple/layout/partials/head.ejs` 中，引入 css 的公式样式文件
 
@@ -57,7 +57,7 @@ markdown_it_plus:
 <link href="https://cdn.bootcss.com/KaTeX/0.7.1/katex.min.css" rel="stylesheet">
 ```
 
-#### 写作过程中的注意事项
+### 写作过程中的注意事项
 
 **1、在 markdown 头定义的时候要定义的时候记得要开启数学公式的支持**
 
@@ -78,7 +78,7 @@ katex: true
 - https://www.codecogs.com/latex/eqneditor.php
 - https://zh.numberempire.com/latexequationeditor.php
 
-#### 重新编译
+### 重新编译
 
 ```shell
 hexo clean && hexo g
