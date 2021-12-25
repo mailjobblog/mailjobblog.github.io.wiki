@@ -1,4 +1,4 @@
-Welcome to the mailjobblog.github.io wiki!
+Hi 👋, Welcome to Li Bin's blog Wiki!
 
 ## WIKI
 ### Hexo博客搭建
