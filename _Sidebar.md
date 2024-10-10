@@ -15,8 +15,6 @@
 - [hexo模板文章图片点击放大](hexo模板文章图片放大)
 
 ## 联系与反馈
-
-- [Discussions](https://github.com/mailjobblog/mailjobblog.github.io/discussions)
 - [FAQ](https://github.com/mailjobblog/mailjobblog.github.io/issues)
 - [Blog](http://blog.mailjob.net)
 
